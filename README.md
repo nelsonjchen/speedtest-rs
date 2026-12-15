@@ -8,7 +8,8 @@ As of now, this project is officially mothballed. I will not be accepting pull r
 
 Alternatives (ordered by GitHub stars at the time of PR):
 
-* to be filled
+* [fast-cli](https://github.com/sindresorhus/fast-cli)
+* [librespeed-cli](https://github.com/librespeed/speedtest-cli)
 
 # speedtest-rs
 
